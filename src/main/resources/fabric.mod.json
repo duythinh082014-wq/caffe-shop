@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "id": "laurashop",
+  "version": "${version}",
+  "name": "Laura Coffee Shop Tycoon",
+  "description": "Chuỗi cửa hàng Laura Coffee: Quán đẹp có mái hiên & bàn ghế, Bảo vệ, Nhân viên, Khách VIP, và Mở nhiều chi nhánh!",
+  "authors": [
+    "MythicDev"
+  ],
+  "license": "MIT",
+  "icon": "assets/laurashop/icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.laurashop.LauraShopMod"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.15.0",
+    "minecraft": "~1.20.1",
+    "java": ">=17",
+    "fabric-api": "*"
+  }
+}
